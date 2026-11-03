@@ -38,6 +38,10 @@ profile_picture:
    Authors: <b>Xingtai Gui</b>, Yucheng Zhou, Dongqian Guo, et al.\
    Links: [[Paper](https://arxiv.org/abs/2610.10390)] [[GitHub](https://github.com/TabGuigui/GeoCoTDrive)]
 
+3. **Scaling Action-Free Video Latent Prediction for Transferable Representations in End-to-End Autonomous Driving** (2026, arXiv)\
+   Authors: <b>Xingtai Gui</b>, Xubin Zhou, Yucheng Zhou, et al.\
+   Links: [[arXiv](https://arxiv.org/abs/2611.02853)] [[Project Page](https://um-lab.github.io/ScaleDrive/)]
+
 4. **TrajDiff: End-to-end Autonomous Driving without Perception Annotation** (Arxiv)\
    Authors: <b>Xingtai Gui</b>, Jianbo Zhao, Wencheng Han, et al.\
    Links: [[Paper](https://arxiv.org/abs/2512.00723)] [[GitHub](https://github.com/TabGuigui/TrajDiff)]
