@@ -25,6 +25,7 @@ profile_picture:
 <h2>News</h2>
 
 - **[2026.09]** Three papers were accepted to NeurIPS 2026, including **WorldDrive** and **GeoCoTDrive**.
+- **[2026.02]** Two papers were accepted to CVPR 2026.
 
 <h2>Recent Publications</h2>
 
@@ -52,10 +53,14 @@ profile_picture:
    
 ### Other publications
 
-1. **SurfelOcc: Self-supervised Occupancy Prediction via 2D Surfel Splatting** (2026, CVPR Findings)\
+1. **ChainFlow-VLA: Causal Flow Planning with Vision-Language Models** (2026, NeurIPS)\
+   Authors: Xiyang Wang, Xinlin Wang, Tingguang Zhou, Gong Chen, <b>Xingtai Gui</b>, et al.\
+   Links: [[Paper](https://arxiv.org/abs/2605.23270)] [[GitHub](https://github.com/AFARI-Research/ChainFlow-VLA)]
+
+2. **SurfelOcc: Self-supervised Occupancy Prediction via 2D Surfel Splatting** (2026, CVPR Findings)\
    Authors: Jikai Wang, <b>Xingtai Gui</b>, et al.\
    Link: [[Paper](https://openaccess.thecvf.com/content/CVPR2026F/papers/Wang_SurfelOcc_Self-supervised_Occupancy_Prediction_via_2D_Surfel_Splatting_CVPRF_2026_paper.pdf)]
-2. **AD-R1: Closed-Loop Reinforcement Learning for End-to-End Autonomous Driving with Impartial World Models** (2026, CVPR Findings)\
+3. **AD-R1: Closed-Loop Reinforcement Learning for End-to-End Autonomous Driving with Impartial World Models** (2026, CVPR Findings)\
    Authors: Tianyi Yan, Tao Tang, <b>Xingtai Gui</b>, et al.\
    Link: [[Paper](https://doi.org/10.48550/arXiv.2511.20325)]
 
