@@ -18,8 +18,8 @@ profile_picture:
 
 <h2>Research Interests</h2>
 <ul>
-  <li>End-to-end autonomous driving</li>
-  <li>World model for physical agent</li>
+  <li>Autonomous driving(WAM/VLA/VA)</li>
+  <li>World model</li>
 </ul>
 
 <h2>News</h2>
