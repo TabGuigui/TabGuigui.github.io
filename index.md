@@ -24,7 +24,8 @@ profile_picture:
 
 <h2>News</h2>
 
-- **[2026.09]** Three papers were accepted to NeurIPS 2026, including **WorldDrive** and **GeoCoTDrive**.
+- **[2026.12]** One paper **TrajBEVAD**(TrajDiff) was accepted to AAAI 2027.
+- **[2026.09]** Three papers were accepted to NeurIPS 2026, including **WorldDrive** and **GeoCoTDrive**
 - **[2026.02]** Two papers were accepted to CVPR 2026.
 
 <h2>Recent Publications</h2>
